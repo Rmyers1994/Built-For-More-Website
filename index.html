@@ -1,3 +1,5 @@
+Updated:
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -15,6 +17,7 @@
         instead of a dead link.
      3) DOWNLOAD_URLS: the PDFs in this repo. Filenames must match
         exactly (lowercase, hyphens, no spaces).
+     4) BOOK_URL: the Kit product page for The First Ten.
 ============================================================ -->
 <script>
 const BFM_CONFIG = {
@@ -23,6 +26,7 @@ const BFM_CONFIG = {
      but emails are NOT captured — fill this in. */
   KIT_FORM_ID: "9680123",
   KIT_LANDING_URL: "https://builtformoreusa.kit.com/0a7a668d3c",
+  BOOK_URL: "https://builtformoreusa.kit.com/products/the-first-ten-a-firefighters-guide-to-th",
   TOOL_URLS: {
     pension:   "https://pension.builtformoreusa.com",
     drop:      "https://dropdecisioncalculator.builtformoreusa.com",
@@ -206,6 +210,24 @@ section{padding:96px 0}
 .res-list .ri-desc{display:block;font-size:13.5px;color:var(--muted);margin-top:2px}
 .res-fine{margin-top:32px;color:var(--muted);font-size:13.5px;max-width:720px}
 
+/* ---------- the book ---------- */
+#book{background:var(--paper);border-bottom:1px solid var(--line)}
+.book-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:64px;align-items:center}
+.book-cover{position:relative;border-radius:14px;overflow:hidden;background:var(--navy);box-shadow:var(--shadow)}
+.book-cover img{width:100%;height:auto}
+.book-cover::after{content:"";position:absolute;inset:auto 0 0 0;height:5px;background:linear-gradient(90deg,var(--gold-hi),var(--gold-lo))}
+.book-copy h2{font-size:clamp(34px,4.6vw,52px);font-weight:600;margin:12px 0 8px}
+.book-flag{display:inline-flex;align-items:center;gap:9px;font-family:'Oswald',sans-serif;font-weight:600;letter-spacing:.2em;font-size:11.5px;text-transform:uppercase;color:var(--navy);background:linear-gradient(135deg,var(--gold-hi),var(--gold-lo));padding:7px 14px;border-radius:4px;margin-bottom:16px}
+.book-sub{font-size:19px;color:var(--muted);margin-bottom:20px}
+.book-copy p{color:var(--muted);font-size:16.5px;margin-bottom:20px}
+.book-list{list-style:none;margin-bottom:24px}
+.book-list li{position:relative;padding-left:20px;margin-bottom:12px;color:var(--muted);font-size:16px;line-height:1.55}
+.book-list li::before{content:"";position:absolute;left:0;top:10px;width:8px;height:8px;background:var(--gold);transform:rotate(45deg)}
+.book-list b{color:var(--ink);font-weight:600}
+.book-meta{font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.16em;font-size:12.5px;font-weight:500;color:var(--muted);margin-bottom:26px}
+.book-cta{display:inline-flex}
+.book-note{margin-top:18px;font-size:22px;color:var(--gold-lo);transform:rotate(-1deg)}
+
 /* ---------- newsletter ---------- */
 #newsletter{background:linear-gradient(180deg,var(--cream) 0%,#EFEAE0 100%);border-top:1px solid var(--line)}
 .nl-box{background:var(--navy);border-radius:18px;padding:64px clamp(28px,6vw,72px);position:relative;overflow:hidden;box-shadow:var(--shadow)}
@@ -243,6 +265,8 @@ footer{background:var(--navy);color:var(--muted-d);border-top:1px solid var(--li
   .dl-grid{grid-template-columns:1fr;gap:52px}
   .about-grid{grid-template-columns:1fr;gap:44px;margin-bottom:44px}
   .about-facts{grid-template-columns:1fr 1fr}
+  .book-grid{grid-template-columns:1fr;gap:40px}
+  .book-cover{max-width:340px}
 }
 @media (max-width:720px){
   .navlinks{display:none;position:absolute;top:72px;left:0;right:0;background:var(--navy);flex-direction:column;align-items:flex-start;gap:0;padding:10px 24px 22px;border-bottom:1px solid var(--line-d)}
@@ -260,6 +284,7 @@ footer{background:var(--navy);color:var(--muted-d);border-top:1px solid var(--li
   .cred-row{gap:10px;flex-direction:column;align-items:flex-start}
   .kit-row{flex-direction:column}
   .kit-row .btn{width:100%}
+  .book-cta{width:100%}
 }
 </style>
 </head>
@@ -293,6 +318,7 @@ footer{background:var(--navy);color:var(--muted-d);border-top:1px solid var(--li
       <a href="#tools">Free Tools</a>
       <a href="#downloads">Free Downloads</a>
       <a href="#resources">Resources</a>
+      <a href="#book">The Book</a>
       <a href="#about">Who's Behind It</a>
       <a href="#newsletter">Newsletter</a>
     </nav>
@@ -326,6 +352,7 @@ footer{background:var(--navy);color:var(--muted-d);border-top:1px solid var(--li
       <div class="hero-ctas">
         <a class="btn btn-gold" href="#tools">Use the Free Tools</a>
         <a class="btn btn-ghost" href="#downloads">Get the Free Downloads</a>
+        <a class="btn btn-ghost" href="#book">Read the Book</a>
       </div>
     </div>
   </div>
@@ -335,6 +362,31 @@ footer{background:var(--navy);color:var(--muted-d);border-top:1px solid var(--li
       <span class="cred-item">Pension board member</span>
       <span class="cred-item">Negotiation team member</span>
       <span class="cred-item">Still riding trucks</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ THE BOOK ============ -->
+<section id="book">
+  <div class="wrap book-grid">
+    <figure class="book-cover rv">
+      <img src="/first-ten-cover.png"
+           alt="The First Ten — a firefighter's guide to the job, the money, and the family"
+           loading="lazy" decoding="async">
+    </figure>
+    <div class="book-copy rv">
+      <div class="book-flag">New · The Book</div>
+      <h2>The First Ten</h2>
+      <p class="book-sub">A firefighter's guide to the job, the money, and the family.</p>
+      <p>Nobody hands you this on day one. You get a helmet, a locker, and a pension you won't understand for another ten years. The rest you're supposed to pick up by watching guys who never figured it out either.</p>
+      <ul class="book-list">
+        <li><b>The job</b> — probation, station culture, and the reputation you build in year one and carry for twenty.</li>
+        <li><b>The money</b> — your pension in plain language, DROP, the 457 nobody explained, and how to build something outside the pension.</li>
+        <li><b>The family</b> — shift-work marriage, the days you miss, and what your people would need to know if you didn't come home.</li>
+      </ul>
+      <div class="book-meta">17 chapters · 7 fillable worksheets · instant PDF</div>
+      <a class="btn btn-gold book-cta" data-book href="#">Get the Book — $19</a>
+      <div class="book-note script">written by a brother on the job, for the ones coming up behind him.</div>
     </div>
   </div>
 </section>
@@ -635,6 +687,7 @@ footer{background:var(--navy);color:var(--muted-d);border-top:1px solid var(--li
         <a href="#downloads">Retirement Checklist</a>
         <a href="#downloads">The Family Pre-Plan</a>
         <a href="#newsletter">Weekly Newsletter</a>
+        <a data-book href="#">The First Ten — $19</a>
       </div>
       <div class="foot-col">
         <h5>Resources</h5>
@@ -674,6 +727,18 @@ footer{background:var(--navy);color:var(--muted-d);border-top:1px solid var(--li
         a.style.display = 'none';
       }
       a.removeAttribute('href');
+    }
+  });
+
+  /* ---- book link from config ---- */
+  document.querySelectorAll('[data-book]').forEach(function(a){
+    var url = BFM_CONFIG.BOOK_URL || "";
+    if(url){
+      a.href = url;
+      a.target = "_blank";
+      a.rel = "noopener";
+    }else{
+      a.style.display = 'none';
     }
   });
 
