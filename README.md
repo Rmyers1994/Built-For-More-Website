@@ -1,29 +1,23 @@
-# Built For More — Landing Page
+# Built For More
 
-Single static HTML file. No build step. Google Fonts is the only external request.
+A static website with a pension calculator, a DROP comparison, a 457(b) growth calculator, and an overtime comparison. It includes two free PDF guides and a link to the Kit checkout for *The First Ten*.
 
-## BFM_CONFIG (top of index.html)
+## Deployment
 
-Already wired:
-- All three tool URLs (pension, DROP, 457vsot subdomains)
-- KIT_LANDING_URL — until a form ID is added, the signup buttons open
-  builtformoreusa.kit.com/0a7a668d3c in a new tab. Nothing is ever a dead link.
+Use the extracted files in the folder that serves the site. Keep `index.html`, both stylesheets, all three scripts, the two PDF guides, and the entire `assets/` directory together. The assets folder contains the brand artwork, icons, fonts, and font licenses. This website requires no build command or package installation.
 
-One optional upgrade — KIT_FORM_ID:
-With the numeric form ID filled in, signups happen inline on the page
-(no redirect, higher conversion). To find it in Kit:
-Grow -> Landing Pages & Forms -> click your form -> look at the browser
-address bar: app.kit.com/forms/1234567/edit -> the number is the ID.
-Paste it as KIT_FORM_ID: "1234567" and redeploy.
+For an existing GitHub repository, merge the files into the folder that already holds the homepage. Keep existing hosting and domain settings. Preserve any other project files you still use.
 
-The form's incentive email in Kit should deliver the Retirement Checklist
-PDF — that is what enforces email-before-download.
+## Ebook checkout
 
-## Deploy
+The gold purchase button opens the Kit checkout in the same browser tab. The Copy checkout link control uses the same address. When a browser blocks automatic copying, the address appears in a selectable field.
 
-Replace the files in the existing landing-page GitHub repo with these
-(index.html + README.md) and commit — Vercel redeploys automatically.
+Kit handles payment and delivery. Keep the paid ebook in Kit and out of the public site files. To change the product, update the purchase link and displayed price together in `index.html`. Verify that the order summary shows the expected product and price before accepting sales.
 
-Education only — not financial advice.
+## Calculators and downloads
 
-(c) Built For More - builtformoreusa.com
+The four calculator links work under the same site address using `#tools/pension`, `#tools/drop`, `#tools/growth`, and `#tools/overtime`. Inputs stay in the browser while moving between tools. Reloading the page restores the examples.
+
+The calculators share formulas in `calculator-math.js`. Review the contribution limits and related help text when the applicable year or rules change. Use the calculator assumptions to check whether a particular plan matches the illustration.
+
+The newsletter form connects to Kit. The downloadable retirement checklist and family pre-plan are the only PDFs included here. The calculator inputs are independent of the newsletter.

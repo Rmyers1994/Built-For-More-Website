@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" width="180" height="180">
+  <filter id="print" x="0" y="0" width="1" height="1" color-interpolation-filters="sRGB">
+    <feTurbulence type="fractalNoise" baseFrequency=".63" numOctaves="3" stitchTiles="stitch" seed="19" result="grain"/>
+    <feColorMatrix in="grain" type="matrix" values="
+      0 0 0 0 .78
+      0 0 0 0 .76
+      0 0 0 0 .70
+      -3 -3 -3 0 3.93"/>
+  </filter>
+  <path filter="url(#print)" d="M0 0h180v180H0z"/>
+</svg>
